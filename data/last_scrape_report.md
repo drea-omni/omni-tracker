@@ -1,10 +1,9 @@
 ## 🔄 Omni Scraper Update Report
-*2026-12-20T07:46:10Z*
+*2026-12-20T22:16:50Z*
 
 ### 📋 Changelog — No new entries
 
-### 🎬 New Demo Weeks (1)
-- `2026-12-18` [December 18, 2026](https://docs.omni.co/demos/2026/20261218)
+### 🎬 Demos — No new weeks
 
 ### 📊 Totals
 - Changelog entries: 727
